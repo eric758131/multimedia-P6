@@ -44,3 +44,37 @@ You don’t have to ever use `eject`. The curated feature set is suitable for sm
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
+```
+react-type
+├─ package-lock.json
+├─ package.json
+├─ public
+│  ├─ favicon.ico
+│  ├─ index.html
+│  ├─ logo192.png
+│  ├─ logo512.png
+│  ├─ manifest.json
+│  └─ robots.txt
+├─ README.md
+├─ src
+│  ├─ App.css
+│  ├─ App.test.tsx
+│  ├─ App.tsx
+│  ├─ busqueda
+│  │  ├─ FormularioBusqueda.tsx
+│  │  └─ ResultadoBusqueda.tsx
+│  ├─ components
+│  │  ├─ ModeloLista.tsx
+│  │  ├─ Result.tsx
+│  │  └─ SumForm.tsx
+│  ├─ index.css
+│  ├─ index.tsx
+│  ├─ logo.svg
+│  ├─ react-app-env.d.ts
+│  ├─ reportWebVitals.ts
+│  ├─ service
+│  │  └─ sketchfabService.ts
+│  └─ setupTests.ts
+└─ tsconfig.json
+
+```
